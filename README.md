@@ -12,13 +12,15 @@ Emulador para Windows de 64 bits con juego local, P2P, Radmin opcional, Kaillera
 4. Configurá y probá los mandos. Entrá en **Jugar local** para comprobar que la ROM inicia.
 5. Para jugar en línea, usen el mismo juego y la misma versión de GenZero en los dos equipos.
 
-## Quién decide los ajustes de la 0.97
+## Quién decide los ajustes de la 0.98
 
-Usen la 0.97 en ambas PC. El anfitrión guarda sus preferencias antes de crear la partida. En Fightcade le corresponde a quien recibe P1, que puede ser distinto de quien mandó el desafío. El invitado toma el perfil para esa partida y conserva sus preferencias personales para la próxima.
+Usen la 0.98 en ambas PC. El anfitrión guarda sus preferencias antes de crear la partida. En Fightcade le corresponde a quien recibe P1, que puede ser distinto de quien mandó el desafío. El invitado toma el perfil para esa partida y conserva sus preferencias personales para la próxima.
 
 - En **Red y video online** elegí motor, VSync y velocidad de CPU. Recomendamos empezar con Direct3D 11, VSync activado y CPU 2×. Si el motor falla en una PC, esa PC puede seguir con DirectDraw sin VSync. La velocidad de la partida se mantiene.
-- En **Avanzado** elegí RunAhead. Para usar el mismo número en las dos máquinas, fijá 0, 1, 2 o 3 cuadros. Con 0 desactivás la anticipación visual. En Automático cada PC ajusta los cuadros según su carga.
-- El anfitrión controla el delay y los mensajes por paquete en P2P, Radmin y Kaillera. En la conexión LAN casual de Fightcade se aplican las preferencias de P1 cuando el servicio deja libre el delay. En Fightcade por Internet y en ranked se conserva la configuración de red del servicio. El ranked de Fightcade mantiene la CPU a 2×. Las partidas retomadas conservan la velocidad del guardado.
+- En **Red y video online** también podés ajustar RunAhead. Para usar el mismo número en las dos máquinas, fijá 0, 1, 2 o 3 cuadros. Con 0 desactivás la anticipación visual. En Automático cada PC ajusta los cuadros según su carga.
+- El anfitrión controla el delay y los mensajes por paquete en P2P, Radmin y Kaillera. En la conexión LAN casual de Fightcade se aplican las preferencias de P1 cuando el servicio deja libre el delay. En Fightcade por Internet y en ranked se conserva la configuración de red del servicio. En ranked, P1 puede elegir 1× o 2× antes de empezar la serie. Las partidas retomadas conservan la velocidad del guardado.
+
+Al crear un perfil o restaurar los ajustes, el modo local y el online arrancan con Direct3D 11, VSync activado, CPU 2× y RunAhead automático. Podés guardar valores distintos para cada modo. En local, RunAhead funciona con UMK3 USA original.
 
 ## Elegí cómo jugar
 

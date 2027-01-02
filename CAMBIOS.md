@@ -1,3 +1,18 @@
+# GenZero 0.98 para Windows
+
+Descargá **Instalar-GenZero-Fightcade-0.98-Sin-ROM.exe** y usá tu propia copia de Ultimate Mortal Kombat 3 USA de Sega Genesis en BIN o ZIP. La descarga viene sin juegos y sin redes Radmin guardadas. Usen la versión 0.98 en las dos PC.
+
+## Qué cambia en esta versión
+
+- **RunAhead** está en Red y video online. El anfitrión elige Automático o fija de 0 a 3 cuadros para ambos jugadores. En Fightcade decide P1. Con Automático, cada PC ajusta el valor según su carga.
+- Los perfiles nuevos y el botón de restaurar usan **Direct3D 11, VSync activado, CPU 2× y RunAhead automático** tanto en local como online. Se conservan las preferencias independientes. En local, RunAhead funciona con UMK3 USA original.
+- En **ranked de Fightcade**, P1 puede elegir CPU 1× o 2× antes de la serie y ambos juegan a la misma velocidad. Fightcade sigue administrando la conexión por Internet.
+- Al acelerar con Tab se mantiene el formato 4:3. Se corrigió el último punto del marcador para espectadores y repeticiones.
+
+Se probaron series FT2 con dos copias en una PC y ambos ajustes de CPU. Queda pendiente comprobar la validación del ranked público entre dos PC. Esta es una versión independiente de la comunidad.
+
+## Archivo
+
 # GenZero 0.97 para Windows
 
 Descargá **Instalar-GenZero-Fightcade-0.97-Sin-ROM.exe** y usá tu copia de UMK3 USA de Mega Drive en formato BIN o ZIP. El instalador de GitHub viene sin juegos y sin una red Radmin preconfigurada. Usá la 0.97 en ambos equipos.
@@ -9,8 +24,6 @@ Descargá **Instalar-GenZero-Fightcade-0.97-Sin-ROM.exe** y usá tu copia de UMK
 - El juego local permite ajustar las opciones antes de empezar. La velocidad de una pelea guardada se conserva al retomarla.
 
 Las pruebas de conexión de esta entrega se hicieron con dos copias en una PC. Queda por validar una partida real entre dos equipos por Internet. Consultá LEEME.txt para instalar y jugar.
-
-## Archivo
 
 # GenZero 0.95
 
